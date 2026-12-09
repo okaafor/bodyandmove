@@ -1,0 +1,82 @@
+{
+  "resources": [
+    {
+      "id": "yoga-sequence",
+      "number": 1,
+      "title": "요가 시퀀스 만들기",
+      "description": "요가 동작 100개 중 원하는 동작을 골라 나만의 시퀀스를 만드는 앱",
+      "url": "https://drive.google.com/file/d/1xUsEk_WMVl00TRe1ZA7n3OGuvdmng0xZ/view?usp=drive_link"
+    },
+    {
+      "id": "yoga-sanskrit",
+      "number": 2,
+      "title": "요가 산스크리트어 공부",
+      "description": "요가 아사나 이름에 쓰이는 산스크리트어를 공부하는 앱",
+      "url": "https://drive.google.com/file/d/1juoKtESw-Eznv8xVW9DtmYPxTT9dw0QV/view?usp=drive_link"
+    },
+    {
+      "id": "stretch-guide",
+      "number": 3,
+      "title": "바디앤무브 스트레칭 가이드",
+      "description": "목부터 발까지 70개 스트레칭 동작의 수행 순서·자세 요점·주요 근육을 정리한 PDF",
+      "url": "https://drive.google.com/file/d/1heEfEQzt6AK0XQ65_2qfjg8TC8Igvdx_/view?usp=drive_link"
+    },
+    {
+      "id": "tennis-elbow-wrist-guide",
+      "number": 4,
+      "title": "테니스엘보 손목 운동 안내서",
+      "description": "테니스엘보 관련 손목 운동을 살펴볼 수 있는 PDF 안내서",
+      "url": "https://drive.google.com/file/d/1anoOJPLvx4EBFE6BTS4A5N44UpfpXimX/view?usp=sharing"
+    },
+    {
+      "id": "scapular-support-guide",
+      "number": 5,
+      "title": "견갑골 지지 가이드",
+      "description": "견갑골 지지에 관한 내용을 살펴볼 수 있는 PDF 안내서",
+      "url": "https://drive.google.com/file/d/1y2BA8sXUswJmERNvrNCU4zD7Ziq6E0jj/view?usp=sharing"
+    },
+    {
+      "id": "core-support-movement-guide",
+      "number": 6,
+      "title": "코어 지지 움직임 가이드",
+      "description": "코어 지지와 움직임을 살펴볼 수 있는 PDF 안내서",
+      "url": "https://drive.google.com/file/d/1tf7aGmmOxYDuEPY-LBpf-_GZbJTTQvks/view?usp=sharing"
+    },
+    {
+      "id": "glute-strengthening-guide",
+      "number": 7,
+      "title": "엉덩이 근육 강화 가이드",
+      "description": "엉덩이 근육을 강화하는 다섯 가지 운동과 운동량 조절 기준을 정리한 PDF 안내서",
+      "url": "https://drive.google.com/file/d/1KKkzmaGNS4P0lNWKXVcjSBKzZ73PC5KV/view?usp=drive_link"
+    },
+    {
+      "id": "shoulder-stretching-guide",
+      "number": 8,
+      "title": "어깨 스트레칭 가이드",
+      "description": "세 가지 어깨 스트레칭과 팔 지지 비교·움직임 연습을 정리한 PDF 안내서",
+      "url": "https://drive.google.com/file/d/19XGEFzXR8lxOwI6v3l4kG-Z0pAVfUju4/view?usp=drive_link"
+    },
+    {
+      "id": "wrist-rehabilitation-guide",
+      "number": 9,
+      "title": "손목 재활 안내서",
+      "description": "손목 재활에 관한 PDF 안내서",
+      "url": "https://drive.google.com/file/d/1TNbarwUw-aN-ZCLH6O_WqV1OVbmJmZdn/view?usp=drivesdk"
+    },
+    {
+      "id": "yoga-anatomy",
+      "number": 10,
+      "title": "요가 해부학",
+      "description": "요가와 관련된 해부학을 살펴볼 수 있는 PDF 자료",
+      "url": "https://drive.google.com/file/d/1ULGadzH_cnXXWuVaSvP-HGjlu3sNYn14/view?usp=drive_link"
+    },
+    {
+      "id": "backbend-relative-flexibility",
+      "number": 11,
+      "title": "후굴과 상대적 유연성 리포트",
+      "description": "뒤로 젖힐 때 허리 한 곳만 찝히는 이유와 등뼈·고관절 앞을 함께 쓰는 연습을 정리한 PDF 리포트",
+      "url": "https://drive.google.com/file/d/1uIai0RtA3a9w3NlF-QtHVcdkNPi7bMlg/view?usp=drivesdk"
+    }
+  ],
+  "nextResourceNumber": 12
+}
